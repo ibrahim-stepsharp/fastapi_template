@@ -1,0 +1,6 @@
+fastapi[all]
+uvicorn[standard]
+python-dotenv
+psycopg2-binary
+pydantic
+pydantic-settings
